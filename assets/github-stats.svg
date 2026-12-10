@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Timothy Serem&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 178, Total Commits  : 4653, Total PRs: 2961, Total Issues: 75, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 178, Total Commits  : 4721, Total PRs: 2986, Total Issues: 105, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 24.099221389639023;
+        stroke-dashoffset: 22.544121398032132;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >75</text>
+      >105</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
