@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Timothy Serem&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 178, Total Commits  : 4774, Total PRs: 3007, Total Issues: 181, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 178, Total Commits  : 4774, Total PRs: 3008, Total Issues: 181, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
