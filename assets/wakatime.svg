@@ -133,11 +133,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >2,260 hrs 16 mins</text>
+      >2,262 hrs 47 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="29.98%">
+      <svg data-testid="lang-progress" width="29.99%">
         <rect
             height="8"
             
@@ -160,7 +160,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="20.49%">
+      <svg data-testid="lang-progress" width="20.47%">
         <rect
             height="8"
             
@@ -183,7 +183,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="18.35%">
+      <svg data-testid="lang-progress" width="18.34%">
         <rect
             height="8"
             
@@ -202,11 +202,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >799 hrs 59 mins</text>
+      >800 hrs</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="10.61%">
+      <svg data-testid="lang-progress" width="10.6%">
         <rect
             height="8"
             
@@ -229,7 +229,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="4.37%">
+      <svg data-testid="lang-progress" width="4.36%">
         <rect
             height="8"
             
@@ -271,7 +271,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >246 hrs 42 mins</text>
+      >246 hrs 49 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -409,7 +409,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >36 hrs 39 mins</text>
+      >36 hrs 41 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -427,12 +427,12 @@
     </g>
   </g><g transform="translate(0, 325)">
     <g class="stagger" style="animation-delay: 2400ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Python">Python:</text>
+      <text class="stat bold" y="12.5" data-testid="PHP">PHP:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >29 hrs 29 mins</text>
+      >31 hrs 19 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -450,12 +450,12 @@
     </g>
   </g><g transform="translate(0, 350)">
     <g class="stagger" style="animation-delay: 2550ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="PHP">PHP:</text>
+      <text class="stat bold" y="12.5" data-testid="Python">Python:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >29 hrs 15 mins</text>
+      >29 hrs 29 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -634,12 +634,12 @@
     </g>
   </g><g transform="translate(0, 550)">
     <g class="stagger" style="animation-delay: 3750ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Prolog">Prolog:</text>
+      <text class="stat bold" y="12.5" data-testid="Astro">Astro:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >10 hrs 31 mins</text>
+      >10 hrs 36 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -657,12 +657,12 @@
     </g>
   </g><g transform="translate(0, 575)">
     <g class="stagger" style="animation-delay: 3900ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Astro">Astro:</text>
+      <text class="stat bold" y="12.5" data-testid="Prolog">Prolog:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >10 hrs 17 mins</text>
+      >10 hrs 31 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
